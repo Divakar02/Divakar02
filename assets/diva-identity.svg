@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Divakar Ejilan — DE identity</title>
-  <desc id="desc">A dark technical identity banner with a glowing animated DE monogram, circuit traces, and the Design Develop Deploy philosophy.</desc>
+  <title id="title">Divakar Ejilan — DIVA identity</title>
+  <desc id="desc">A dark technical identity banner with a glowing animated DIVA wordmark, circuit traces, and the Design Develop Deploy philosophy.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset=".55" stop-color="#0b1d31"/><stop offset="1" stop-color="#102e48"/></linearGradient>
     <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#36d7ff"><animate attributeName="stop-color" values="#36d7ff;#7b8cff;#36d7ff" dur="7s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#5b8cff"><animate attributeName="stop-color" values="#5b8cff;#36d7ff;#5b8cff" dur="7s" repeatCount="indefinite"/></stop></linearGradient>
