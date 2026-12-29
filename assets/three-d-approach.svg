@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">The 3D approach — Design, Develop, Deploy</title>
+  <desc id="desc">Three connected stages showing the path from problem understanding to building and shipping software.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1726"/><stop offset="1" stop-color="#102b42"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#36d7ff"/><stop offset="1" stop-color="#718cff"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="246" rx="18" fill="url(#panel)" stroke="#21425c"/>
+  <path d="M200 105H1000" stroke="url(#line)" stroke-width="2" stroke-dasharray="8 9"><animate attributeName="stroke-dashoffset" from="0" to="-68" dur="3s" repeatCount="indefinite"/></path>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(200 105)">
+      <circle r="39" fill="#0b2134" stroke="#36d7ff" stroke-width="2"/>
+      <path d="M-13 12L12-13M-10-14l24 24M-17-17l7 7" fill="none" stroke="#b9efff" stroke-width="3" stroke-linecap="round"/>
+      <circle r="47" fill="none" stroke="#36d7ff" stroke-opacity=".25"><animate attributeName="r" values="43;54;43" dur="3s" repeatCount="indefinite"/></circle>
+      <text y="78" fill="#eaf7ff" font-size="20" font-weight="700">01 / DESIGN</text>
+      <text y="104" fill="#9db6c9" font-size="13">Understand the problem</text>
+    </g>
+    <g transform="translate(600 105)">
+      <circle r="39" fill="#0b2134" stroke="#4cbbff" stroke-width="2"/>
+      <path d="M-15-13L-28 0-15 13M15-13L28 0 15 13M7-20L-7 20" fill="none" stroke="#b9efff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle r="47" fill="none" stroke="#4cbbff" stroke-opacity=".25"><animate attributeName="r" values="43;54;43" dur="3s" begin="1s" repeatCount="indefinite"/></circle>
+      <text y="78" fill="#eaf7ff" font-size="20" font-weight="700">02 / DEVELOP</text>
+      <text y="104" fill="#9db6c9" font-size="13">Build the solution</text>
+    </g>
+    <g transform="translate(1000 105)">
+      <circle r="39" fill="#0b2134" stroke="#718cff" stroke-width="2"/>
+      <path d="M-17 3L-5 15 19-13" fill="none" stroke="#d8e2ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle r="47" fill="none" stroke="#718cff" stroke-opacity=".25"><animate attributeName="r" values="43;54;43" dur="3s" begin="2s" repeatCount="indefinite"/></circle>
+      <text y="78" fill="#eaf7ff" font-size="20" font-weight="700">03 / DEPLOY</text>
+      <text y="104" fill="#9db6c9" font-size="13">Ship and improve</text>
+    </g>
+  </g>
+</svg>
