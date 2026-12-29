@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:07111F,45:123B5D,100:00C2FF&text=DIVAKAR%20EJILAN&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Design%20%20%E2%80%A2%20%20Develop%20%20%E2%80%A2%20%20Deploy&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Divakar Ejilan profile banner" />
+  <img src="assets/diva-identity.svg" width="100%" alt="Animated DIVA identity banner" />
 
   <h3>Engineering ideas into useful products.</h3>
 
@@ -55,6 +55,18 @@ I enjoy taking ideas from a rough concept to a working product — understanding
 <div align="center">
 
   <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,html,css,react,nodejs,express,mongodb,mysql,flutter,git,github,linux,azure&perline=9" alt="Technology stack" />
+
+</div>
+
+## / contribution snake
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Divakar02/Divakar02/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Divakar02/Divakar02/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Divakar02/Divakar02/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 
 </div>
 
