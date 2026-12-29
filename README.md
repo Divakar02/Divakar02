@@ -35,22 +35,11 @@ I enjoy taking ideas from a rough concept to a working product — understanding
 
 ## / the 3D approach
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>01 / DESIGN</h3>
-      Understand the problem. Shape clear, intuitive experiences.
-    </td>
-    <td width="33%" align="center">
-      <h3>02 / DEVELOP</h3>
-      Turn ideas into reliable, useful software.
-    </td>
-    <td width="33%" align="center">
-      <h3>03 / DEPLOY</h3>
-      Ship, measure, improve, and keep moving.
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+  <img src="assets/three-d-approach.svg" width="100%" alt="Animated Design Develop Deploy process" />
+
+</div>
 
 ## / selected work
 
